@@ -1,0 +1,27 @@
+version = 1
+revision = 5
+requires-python = ">=3.15"
+resolution-markers = [
+    "platform_python_implementation != 'PyPy'",
+    "platform_python_implementation == 'PyPy'",
+]
+
+[[package]]
+name = "json-rpc"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "jsonrpclib-pelix" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "jsonrpclib-pelix", specifier = ">=1.2.1" }]
+
+[[package]]
+name = "jsonrpclib-pelix"
+version = "1.2.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/76/ab/051701f965d2daf25522a79961bf76f89cf33ffe210d20d363080967bf48/jsonrpclib_pelix-1.2.1.tar.gz", hash = "sha256:f673454144b154ff814e8698f32c88685b551f5c94ec8b77c4dab0728befa5ae", size = 99722, upload-time = "2026-12-02T21:08:07.611Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/15/cd/787cfd338272ba936250a58cfdda8aa91e8be38aa6a5703af7d076af54fe/jsonrpclib_pelix-1.2.1-py2.py3-none-any.whl", hash = "sha256:ee0d8953ba3bfcfe97ad96a4288416d50049afa817d179e4f602449d5378d261", size = 57772, upload-time = "2026-12-02T21:08:06.235Z" },
+]
